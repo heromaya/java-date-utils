@@ -1,0 +1,25 @@
+# Maven - 忽略构建产物和日志
+target/
+*.log
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA - 忽略项目配置文件
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse - 忽略项目配置文件
+.classpath
+.project
+.settings/
+.metadata/
+
+# VS Code - 忽略工作区配置
+.vscode/
+
+# OS - 忽略系统文件
+.DS_Store
+Thumbs.db
